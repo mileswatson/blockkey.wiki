@@ -6,7 +6,7 @@ Publishers should be able to create (forge) license keys for software that they 
 
 #### Selling
 
-Owners of license keys should be able to sell them to other users.
+Owners of license keys should be able to transfer them to other users.
 
 #### Verifiable
 
