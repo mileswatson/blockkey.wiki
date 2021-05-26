@@ -1,5 +1,3 @@
-## Criteria
-
 In this section, I present some of the criteria that the solution should satisfy (in decreasing order of importance).
 
 #### Forging
