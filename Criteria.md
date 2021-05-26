@@ -1,7 +1,3 @@
-## Introduction
-
-In this whitepaper, I propose a decentralised method for selling and verifying software licenses.
-
 ## Criteria
 
 In this section, I present some of the criteria that the solution should satisfy (in decreasing order of importance).
