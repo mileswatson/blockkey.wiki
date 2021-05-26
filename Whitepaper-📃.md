@@ -1,5 +1,3 @@
-Written by Miles Watson.
-
 ## Introduction
 
 In this whitepaper, I propose a decentralised method for selling and verifying software licenses.
