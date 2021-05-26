@@ -16,4 +16,6 @@ There should be no argument as to who owns which key. Software should be able to
 
 The system should not be solely reliant on a single entity - it should be resilient to failure. As an extension to this, all interactions should be as trustless as possible (including verifying licenses).
 
+#### Independence
 
+The system should be able to function on its own, without relying on external systems (e.g. other currencies, escrow agents).
