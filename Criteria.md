@@ -10,7 +10,7 @@ Owners of license keys should be able to transfer them to other users.
 
 #### Verifiable
 
-There should be no argument as to who owns which key. Software should be able to check that a consumer owns a particular license key "a priori" (without prior knowledge or experience). In addition, verification should be as fast as possible, so as not to create unnecessary delays for consumers.
+There should be no argument as to who owns which key. Software should be able to check that a consumer owns a particular license key "a priori" (without prior knowledge or experience). In addition, verification should be as fast as possible, so as not to create unnecessary startup delays for consumers.
 
 #### Decentralization
 
