@@ -20,6 +20,6 @@ There should be no argument as to who owns which key. Software should be able to
 
 #### Decentralization
 
-The system should not be solely reliant on a single entity - it should be resilient to failure. As an extension to this, all interactions should be as trust-less as possible (including verifying licenses).
+The system should not be solely reliant on a single entity - it should be resilient to failure. As an extension to this, all interactions should be as trustless as possible (including verifying licenses).
 
 
